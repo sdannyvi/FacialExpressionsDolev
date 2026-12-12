@@ -63,3 +63,6 @@ debug/
 req-local.txt
 
 /env-manifests
+
+# presentation
+presentation/
